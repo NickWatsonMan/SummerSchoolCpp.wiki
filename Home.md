@@ -1,4 +1,4 @@
-**Welcome to the SummerSchoolCpp!**
+**Welcome to the SummerSchoolCpp!**  
 If you need more information about this school here's the link [SUMMER CODE SCHOOL](http://it-edu.mipt.ru/ru/school_olymp/summer15). 
 
 **Plan:**
